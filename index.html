@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Courses - Enjoy your studying</title>
+    <link rel="stylesheet" href="reset.css">
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <h3 class="courses-title">Enjoy your studying!</h3>
+        <h2 class="courses-description">Our online courses</h2>
+    </header>
+
+    <main>
+        <div class="container">
+            <section class="courses">
+                <div class="courses-top-line">
+                    <ul class="courses-nav-list">
+                        <li class="courses-nav-item">
+                            <button class="courses-nav-btn__active" type="button">
+                                All <span class="courses-count" data-category="all"></span>
+                            </button>
+                        </li>
+                        <li class="courses-nav-item">
+                            <button class="courses-nav-btn" type="button">
+                                Marketing <span class="courses-count" data-category="marketing"></span>
+                            </button>
+                        </li>
+                        <li class="courses-nav-item">
+                            <button class="courses-nav-btn" type="button">
+                                Management <span class="courses-count" data-category="management"></span>
+                            </button>
+                        </li>
+                        <li class="courses-nav-item">
+                            <button class="courses-nav-btn" type="button">
+                                HR & Recruiting <span class="courses-count" data-category="hr"></span>
+                            </button>
+                        </li>
+                        <li class="courses-nav-item">
+                            <button class="courses-nav-btn" type="button">
+                                Design <span class="courses-count" data-category="design"></span>
+                            </button>
+                        </li>
+                        <li class="courses-nav-item">
+                            <button class="courses-nav-btn" type="button">
+                                Development <span class="courses-count" data-category="development"></span>
+                            </button>
+                        </li>
+                    </ul>
+                    <input class="courses-search-bar" type="text" placeholder="Search course...">
+                    <img class="courses-search-bar-img" src="./assets/img/icons/search-icon.svg" alt="search-icon">
+                </div>
+                <div class="courses-grid">
+                    <div class="courses-card">
+                        <img src="./assets/img/1.jpg" alt="The Ultimate Google Ads Training Course">
+                        <div class="courses-card-about">
+                            <p class="courses-card-tag marketing">Marketing</p>
+                            <h4 class="courses-card-title">The Ultimate Google Ads Training Course</h4>
+                            <div class="courses-card-info-wrapper">
+                                <p class="courses-card-price">$100</p>
+                                <span class="courses-card-author">| by Jerome Bell</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="courses-card">
+                        <img src="./assets/img/2.jpg" alt="The Ultimate Google Ads Training Course">
+                        <div class="courses-card-about">
+                            <p class="courses-card-tag management">Management</p>
+                            <h4 class="courses-card-title">Prduct Management Fundamentals</h4>
+                            <div class="courses-card-info-wrapper">
+                                <p class="courses-card-price">$480</p>
+                                <span class="courses-card-author">| by Marvin McKinney</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="courses-card">
+                        <img src="./assets/img/3.jpg" alt="The Ultimate Google Ads Training Course">
+                        <div class="courses-card-about">
+                            <p class="courses-card-tag hr">HR & Recruting</p>
+                            <h4 class="courses-card-title">HR Management and Analytics</h4>
+                            <div class="courses-card-info-wrapper">
+                                <p class="courses-card-price">$200</p>
+                                <span class="courses-card-author">| by Leslie Alexander Li</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="courses-card">
+                        <img src="./assets/img/4.jpg" alt="The Ultimate Google Ads Training Course">
+                        <div class="courses-card-about">
+                            <p class="courses-card-tag marketing">Marketing</p>
+                            <h4 class="courses-card-title">Brand Management & PR Communications</h4>
+                            <div class="courses-card-info-wrapper">
+                                <p class="courses-card-price">$530</p>
+                                <span class="courses-card-author">| by Kristin Watson</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="courses-card">
+                        <img src="./assets/img/5.jpg" alt="The Ultimate Google Ads Training Course">
+                        <div class="courses-card-about">
+                            <p class="courses-card-tag design">Design</p>
+                            <h4 class="courses-card-title">Graphic Design Basic</h4>
+                            <div class="courses-card-info-wrapper">
+                                <p class="courses-card-price">$500</p>
+                                <span class="courses-card-author">| by Guy Hawkins</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="courses-card">
+                        <img src="./assets/img/6.jpg" alt="The Ultimate Google Ads Training Course">
+                        <div class="courses-card-about">
+                            <p class="courses-card-tag management">Management</p>
+                            <h4 class="courses-card-title">Business Development Management</h4>
+                            <div class="courses-card-info-wrapper">
+                                <p class="courses-card-price">$400</p>
+                                <span class="courses-card-author">| by Dianne Russell</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="courses-card">
+                        <img src="./assets/img/7.jpg" alt="The Ultimate Google Ads Training Course">
+                        <div class="courses-card-about">
+                            <p class="courses-card-tag development">Development</p>
+                            <h4 class="courses-card-title">Highload Software Architecture</h4>
+                            <div class="courses-card-info-wrapper">
+                                <p class="courses-card-price">$600</p>
+                                <span class="courses-card-author">| by Brooklyn Simmons</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="courses-card">
+                        <img src="./assets/img/8.jpg" alt="The Ultimate Google Ads Training Course">
+                        <div class="courses-card-about">
+                            <p class="courses-card-tag hr">HR & Recruting</p>
+                            <h4 class="courses-card-title">Human Resources – Selection and Recruitment</h4>
+                            <div class="courses-card-info-wrapper">
+                                <p class="courses-card-price">$150</p>
+                                <span class="courses-card-author">| by Kathryn Murphy</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="courses-card">
+                        <img src="./assets/img/9.jpg" alt="The Ultimate Google Ads Training Course">
+                        <div class="courses-card-about">
+                            <p class="courses-card-tag design">Design</p>
+                            <h4 class="courses-card-title">User Experience. Human-centered Design</h4>
+                            <div class="courses-card-info-wrapper">
+                                <p class="courses-card-price">$240</p>
+                                <span class="courses-card-author">| by Cody Fisher</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="courses-card">
+                        <img src="./assets/img/1.jpg" alt="The Ultimate Google Ads Training Course">
+                        <div class="courses-card-about">
+                            <p class="courses-card-tag marketing">Marketing</p>
+                            <h4 class="courses-card-title">The Ultimate Google Ads Training Course</h4>
+                            <div class="courses-card-info-wrapper">
+                                <p class="courses-card-price">$100</p>
+                                <span class="courses-card-author">| by Jerome Bell</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="courses-card">
+                        <img src="./assets/img/2.jpg" alt="The Ultimate Google Ads Training Course">
+                        <div class="courses-card-about">
+                            <p class="courses-card-tag management">Management</p>
+                            <h4 class="courses-card-title">Prduct Management Fundamentals</h4>
+                            <div class="courses-card-info-wrapper">
+                                <p class="courses-card-price">$480</p>
+                                <span class="courses-card-author">| by Marvin McKinney</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="courses-card">
+                        <img src="./assets/img/3.jpg" alt="The Ultimate Google Ads Training Course">
+                        <div class="courses-card-about">
+                            <p class="courses-card-tag hr">HR & Recruting</p>
+                            <h4 class="courses-card-title">HR Management and Analytics</h4>
+                            <div class="courses-card-info-wrapper">
+                                <p class="courses-card-price">$200</p>
+                                <span class="courses-card-author">| by Leslie Alexander Li</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="courses-card">
+                        <img src="./assets/img/4.jpg" alt="The Ultimate Google Ads Training Course">
+                        <div class="courses-card-about">
+                            <p class="courses-card-tag marketing">Marketing</p>
+                            <h4 class="courses-card-title">Brand Management & PR Communications</h4>
+                            <div class="courses-card-info-wrapper">
+                                <p class="courses-card-price">$530</p>
+                                <span class="courses-card-author">| by Kristin Watson</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="courses-card">
+                        <img src="./assets/img/5.jpg" alt="The Ultimate Google Ads Training Course">
+                        <div class="courses-card-about">
+                            <p class="courses-card-tag design">Design</p>
+                            <h4 class="courses-card-title">Graphic Design Basic</h4>
+                            <div class="courses-card-info-wrapper">
+                                <p class="courses-card-price">$500</p>
+                                <span class="courses-card-author">| by Guy Hawkins</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="courses-card">
+                        <img src="./assets/img/6.jpg" alt="The Ultimate Google Ads Training Course">
+                        <div class="courses-card-about">
+                            <p class="courses-card-tag management">Management</p>
+                            <h4 class="courses-card-title">Business Development Management</h4>
+                            <div class="courses-card-info-wrapper">
+                                <p class="courses-card-price">$400</p>
+                                <span class="courses-card-author">| by Dianne Russell</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="courses-card">
+                        <img src="./assets/img/7.jpg" alt="The Ultimate Google Ads Training Course">
+                        <div class="courses-card-about">
+                            <p class="courses-card-tag development">Development</p>
+                            <h4 class="courses-card-title">Highload Software Architecture</h4>
+                            <div class="courses-card-info-wrapper">
+                                <p class="courses-card-price">$600</p>
+                                <span class="courses-card-author">| by Brooklyn Simmons</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="courses-card">
+                        <img src="./assets/img/8.jpg" alt="The Ultimate Google Ads Training Course">
+                        <div class="courses-card-about">
+                            <p class="courses-card-tag hr">HR & Recruting</p>
+                            <h4 class="courses-card-title">Human Resources – Selection and Recruitment</h4>
+                            <div class="courses-card-info-wrapper">
+                                <p class="courses-card-price">$150</p>
+                                <span class="courses-card-author">| by Kathryn Murphy</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="courses-card">
+                        <img src="./assets/img/9.jpg" alt="The Ultimate Google Ads Training Course">
+                        <div class="courses-card-about">
+                            <p class="courses-card-tag design">Design</p>
+                            <h4 class="courses-card-title">User Experience. Human-centered Design</h4>
+                            <div class="courses-card-info-wrapper">
+                                <p class="courses-card-price">$240</p>
+                                <span class="courses-card-author">| by Cody Fisher</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="courses-load-btn-wrapper">
+                    <img src="./assets/img/icons/load-icon.svg" alt="load-icon">
+                    <button class="courses-load-btn">Load more</button>
+                </div>
+            </section>
+        </div>
+    </main>
+
+</body>
+
+</html>
